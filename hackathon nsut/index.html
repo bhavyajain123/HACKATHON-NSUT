@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavyapath - Digital Poetry Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>काव्यपथ (Kavyapath)</h1>
+        <p>हिंदी कविता प्रेमियों के लिए एक डिजिटल मंच</p>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <nav>
+        <button class="category" data-category="प्रेम">प्रेम</button>
+        <button class="category" data-category="विरह">विरह</button>
+        <button class="category" data-category="देशभक्ति">देशभक्ति</button>
+        <button class="category" data-category="अन्य">अन्य</button>
+    </nav>
+
+    <main>
+        <section id="poem-form-section">
+            <h2>अपनी कविता साझा करें</h2>
+            <form id="poem-form">
+                <input type="text" id="author" placeholder="आपका नाम" required>
+                <input type="text" id="title" placeholder="कविता का शीर्षक" required>
+                <textarea id="content" placeholder="अपनी कविता यहाँ लिखें..." required></textarea>
+                <select id="category">
+                    <option value="प्रेम">प्रेम</option>
+                    <option value="विरह">विरह</option>
+                    <option value="देशभक्ति">देशभक्ति</option>
+                    <option value="अन्य">अन्य</option>
+                </select>
+                <button type="submit">कविता जोड़ें</button>
+            </form>
+        </section>
+
+        <section id="poems">
+            <h2>कविताएँ</h2>
+            <div id="poem-list"></div>
+        </section>
+    </main>
+</body>
+</html>
